@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="../project/favicon-32x32 1.png">
+    <title>About Onions</title>
+    <style>
+      body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f9f4;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      animation: fadeInDown 1.5s ease;
+    }
+    nav {
+     background-color: #388E3C; 
+     display: flex; 
+     justify-content: center; 
+     padding: 0.5rem; 
+     position: sticky; 
+     top: 0; 
+     z-index: 1000;  
+     animation: slideIn 1.5s ease;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #FFD700;
+    }
+    footer {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+     .grid-container { 
+      display: grid; 
+      grid-template-areas: "left content right"; 
+      grid-template-columns: 1fr 2fr 1fr; 
+      gap: 1rem; 
+      padding: 2rem; 
+      align-items: center; 
+    } 
+    .left { 
+      grid-area: left; 
+      text-align: center; 
+    } 
+    .content { 
+      grid-area: content; 
+    }
+    .right { 
+      grid-area: right; 
+      text-align: center; 
+    } 
+    .grid-container img { 
+      max-width: 100%; 
+      border-radius: 8px; 
+    }
+
+    @media (max-width: 768px) { 
+      .grid-container { 
+        grid-template-areas: 
+        "left" 
+        "content" 
+        "right"; 
+        grid-template-columns: 1fr; 
+      } 
+    }
+
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    </style>
+</head>
+<body>
+     <header>
+    <h1>Welcome to Fresh Vegetables</h1>
+    <p>Healthy, organic, and farm-fresh produce</p>
+  </header>
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="../project/index.html#about">About</a>
+    <a href="../project/index.html#shop">Check</a>
+    <a href="../project/index.html#contact">Contact</a>
+  </nav>
+
+  
+
+  <div class="heading">
+    <div class="image">
+      
+   <div class="grid-container"> 
+    <div class="left"> 
+      <img src="https://tse4.mm.bing.net/th/id/OIP.9Pcd-u3XqkfeAGtiSirLqAAAAA?cb=defcache2&pid=ImgDet&defcache=1&w=150&h=150&c=7&dpr=1.4&o=7&rm=3" alt="Bell Pepper Left"> 
+    </div> 
+    <div class="content"> 
+      <h1>Onions</h1>
+      <p> 
+        Three colour varieties of onions offer different possibilities for the cook:
+
+Yellow or brown onions are sweet, with many cultivars bred specifically to accentuate this sweetness, such as Vidalia, Walla Walla, Cévennes, and Bermuda. Yellow onions turn a rich, dark brown when caramelised and are used to add a sweet flavour to various dishes, such as French onion soup.
+Red or purple onions, known for their sharp pungent flavour, are commonly cooked in many cuisines, and used raw and in grilling.
+White onions are mild in flavour; they have a golden colour when cooked and a particularly sweet flavour when sautéed.
+While the large, mature onion bulb is most often eaten, onions can be eaten at immature stages. Young plants may be harvested before bulbing occurs and used whole as spring onions or scallions. When an onion is harvested after bulbing has begun, but the onion is not yet mature, the plants are sometimes referred to as "summer" onions. Onions may be bred and grown to mature at smaller sizes, known as pearl, boiler, or pickler onions; these are not true pearl onions which are a different species. Pearl and boiler onions may be cooked as a vegetable rather than as an ingredient, while pickler onions are often preserved in vinegar as a long-lasting relish. Onions pickled in vinegar are eaten as a side serving with traditional pub food such as a ploughman's lunch.
+
+Onions are commonly chopped and used as an ingredient in various hearty warm dishes, and may be used as a main ingredient in their own right, for example in French onion soup, creamed onions, and onion chutney. They are versatile and can be baked, boiled, braised, grilled, fried, roasted, sautéed, or eaten raw in salads. Onions are a major ingredient of some curries; the Persian-style dopiaza's name means "double onion", and it is used both in the dish's sour curry sauce and as a garnish. Onion powder is a seasoning made from finely ground, dehydrated onions; it is often included in seasoned salt and spice mixes.
+      </p> 
+    </div> 
+    <div class="right"> 
+      <img src="https://koala.sh/api/image/v2-b6xww-oelde.jpg?width=1344&height=768&dream" alt="Bell Pepper Right"> 
+    </div> 
+  </div> 
+
+   <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+    
+</body>
+</html>

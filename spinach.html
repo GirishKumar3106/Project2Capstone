@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spinach - Fresh Vegetables</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../project/favicon-32x32 1.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(120deg, #d4fc79, #96e6a1);
+      color: #333;
+    }
+
+  
+    .hero {
+      background: linear-gradient(90deg, #4CAF50, #2e7d32);
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+      border-bottom-left-radius: 50% 20%;
+      border-bottom-right-radius: 50% 20%;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      animation: fadeInDown 1.5s ease;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+  
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #388E3C;
+      padding: 0.8rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: slideIn 1.5s ease;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    nav a:hover {
+      color: #FFD700;
+      transform: scale(1.1);
+    }
+
+   
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 3rem;
+    }
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #2e7d32;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 1rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+
+    footer {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+   
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+ 
+  <div class="hero">
+    <h1>Spinach - The Super Green</h1>
+    <p>Nutritious, versatile, and farm-fresh</p>
+  </div>
+
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="../project/index.html#about">About</a>
+    <a href="../project/index.html#shop">Shop</a>
+    <a href="../project/index.html#contact">Contact</a>
+  </nav>
+
+  
+  <div class="grid-container">
+    <div class="card">
+      <h3>Nutrition</h3>
+      <ul>
+        <li>Rich in Iron and Calcium</li>
+        <li>High in Vitamin A, C, and K</li>
+        <li>Contains antioxidants like lutein</li>
+        <li>Low in calories</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Varieties</h3>
+      <ul>
+        <li>Savoy Spinach</li>
+        <li>Flat-leaf Spinach</li>
+        <li>Baby Spinach</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Uses</h3>
+      <ul>
+        <li>Fresh salads</li>
+        <li>Sauteed side dishes</li>
+        <li>Soups and curries</li>
+        <li>Smoothies</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Fresh Spinach</h3>
+      <img src="https://th.bing.com/th/id/OIP._inzdgVRTZrGZSL_9VciRQHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fresh Spinach">
+    </div>
+  </div>
+
+  
+  <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+</body>
+</html>

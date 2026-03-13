@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Vegetables</title>
+  <link rel="icon" type="png/jpg" href="../project/favicon-32x32 1.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f9f4;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      animation: fadeInDown 1.5s ease;
+    }
+    nav {
+     background-color: #388E3C; 
+     display: flex; 
+     justify-content: center; 
+     padding: 0.5rem; 
+     position: sticky; 
+     top: 0; 
+     z-index: 1000;  
+     animation: slideIn 1.5s ease;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #FFD700;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      transform: scale(1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+    .card img:hover {
+      transform: scale(1.1);
+    }
+    section {
+      padding: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+    footer {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background-color: #388E3C;
+    }
+    .link{
+      text-decoration: none;
+    }
+    .link h2{
+      color: black;
+    }
+
+  .hero {
+  background: linear-gradient(135deg, #1583d2, #81C784); /* Green gradient */
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  animation: fadeInUp 1.5s ease;
+}
+
+.hero-content {
+  padding: 2rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3); /* Adds depth */
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.hero-btn {
+  background: linear-gradient(90deg, #FFD700, #FFA500); /* Gold to orange gradient */
+  color: #333;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: linear-gradient(90deg, #FFA500, #FF6347); /* Orange to tomato */
+}
+
+
+/* Toggle switch styling */
+.switch {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  width: 60px;
+  height: 25px;
+  background: #ccc;
+  border-radius: 25px;
+  cursor: pointer;
+  z-index: 10000;
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  width: 19px;
+  height: 19px;
+  background: grey;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  transition: 0.3s;
+}
+#theme-toggle:checked + .switch {
+  background: #3f10e9;
+}
+#theme-toggle:checked + .switch::after {
+  transform: translateX(31px);
+}
+
+#theme-toggle:checked ~ header,
+#theme-toggle:checked ~ footer {
+  background: #222;
+  color: #f4f4f4;
+}
+
+#theme-toggle:checked ~ nav {
+  background-color: lightseagreen;
+
+}
+#theme-toggle:checked ~ nav a {
+  color: #f4f4f4;
+}
+
+#theme-toggle:checked ~ .hero {
+  background: linear-gradient(135deg, #636060, #444);
+  color: #f4f4f4;
+}
+#theme-toggle:checked ~ .hero-btn {
+  background: linear-gradient(90deg, #555, #777);
+  color: #f4f4f4;
+}
+#theme-toggle:checked ~ .hero-btn:hover {
+  background: linear-gradient(90deg, #777, #999);
+}
+
+#theme-toggle:checked ~ .container .card {
+  background: #716f6f;
+  color: #f4f4f4;
+}
+
+#theme-toggle:checked ~ section {
+  color: #eff2f5;
+  background-color: #333;
+}
+
+#theme-toggle:checked ~ .container
+{
+  background-color: #363434;
+  color: #f4f4f4;
+}
+
+#theme-toggle:checked ~ section h2{
+    color: yellow;
+}
+
+
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Veggie Basket</h1>
+    <p>Healthy, organic, and farm-fresh produce</p>
+  </header>
+  
+
+
+  <input type="checkbox" id="theme-toggle" hidden>
+<label for="theme-toggle" class="switch"></label>
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+   
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Fresh From Farm to Table</h2>
+      <p>Discover the healthiest organic vegetables, grown with care and delivered fresh to you.</p>
+      <a href="#shop" class="hero-btn">Shop Now</a>
+    </div>
+  </section>
+
+  
+  <section id="shop" class="container">
+    <div class="card">
+      <a href="../project/tomato.html" target="_blank" class="link">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.JMRIOYp2jmlICSlEma_3gQHaE7?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tomatoes">
+      <h2>Tomatoes</h2>
+      <p>Juicy and rich in antioxidants.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/carrot.html" target="_blank" class="link">
+      <img src="https://wfpbvidafood.files.wordpress.com/2020/10/carrots.jpg" alt="Carrots">
+      <h2>Carrots</h2>
+      <p>Crunchy, sweet, and full of Vitamin A.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/spinach.html" target="_blank" class="link">
+      <img src="https://cdn.mos.cms.futurecdn.net/atyrpYQoxdoTzmEgu8HMWE-1200-80.jpg" alt="Spinach">
+      <h2>Spinach</h2>
+      <p>Leafy green packed with iron.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/broccoli.html" target="_blank" class="link">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.KSsLTsX2XD2f8PueU1YrEQHaHF?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Broccoli">
+      <h2>Broccoli</h2>
+      <p>Rich in fiber and Vitamin C.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/potato.html" target="_blank" class="link">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.LmnMbxl475cjC_4MRQxvRQHaGl?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Potatoes">
+      <h2>Potatoes</h2>
+      <p>Versatile and energy-packed tubers.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/cucumbers.html" target="_blank" class="link">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.6OHma8LQfF0iUNXa5RoKkQHaGS?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cucumbers">
+      <h2>Cucumbers</h2>
+      <p>Refreshing and hydrating vegetable.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/onion.html" target="_blank" class="link">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.bTJtVeTmqW3g8BULNOGO4gHaHa?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Onions">
+      <h2>Onions</h2>
+      <p>Flavorful base for countless dishes.</p>
+      </a>
+    </div>
+    <div class="card">
+      <a href="../project/bellpeppers.html" target="_blank" class="link">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.jSuXiFyKqgAH1hjHs81jzAHaE8?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bell Peppers">
+      <h2>Bell Peppers</h2>
+      <p>Colorful and packed with Vitamin C.</p>
+      </a>
+    </div>
+  </section>
+
+  
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At Veggie Basket, we are passionate about bringing healthy, organic, and farm-fresh produce straight to your table. 
+      Our mission is to support local farmers, promote sustainable agriculture, and provide nutritious food for every household.
+    </p>
+  </section>
+
+  
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We'd love to hear from you! Fill out the form below or reach us directly at <b>freshveggiesgirish@example.com</b>.</p>
+    <form>
+      <input type="text" placeholder="Your Name" id="name">
+      <span id="nameerrormsg"></span>
+      <input type="email" placeholder="Your Email" id="email">
+      <span id="emailerrormsg"></span>
+      <textarea rows="5" placeholder="Your Message" id="counter"></textarea>
+      <span id="count"></span>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const name= document.getElementById("name");
+    const email=document.getElementById("email");
+    const ta=document.getElementById("counter");
+
+    const namemsg=document.getElementById("nameerrormsg");
+    const emailmsg=document.getElementById("emailerrormsg");
+    const count=document.getElementById("count");
+
+    const form = document.querySelector("form");
+
+  
+  const successPopup = document.createElement("div");
+  successPopup.style.position = "fixed";
+  successPopup.style.top = "50%";
+  successPopup.style.left = "50%";
+  successPopup.style.transform = "translate(-50%, -50%)";
+  successPopup.style.background = "#4CAF50";
+  successPopup.style.color = "white";
+  successPopup.style.padding = "1.5rem";
+  successPopup.style.borderRadius = "8px";
+  successPopup.style.boxShadow = "0 4px 10px rgba(0,0,0,0.3)";
+  successPopup.style.display = "none";
+  successPopup.style.zIndex = "2000";
+  successPopup.textContent = "✅ Form submitted successfully!";
+  document.body.appendChild(successPopup);
+
+   name.addEventListener("input", () => {
+    if (name.value.trim().length < 3) {
+      namemsg.textContent = "Name must be at least 3 characters.";
+      namemsg.style.color = "red";
+    } else {
+      namemsg.textContent = "Looks good!";
+      namemsg.style.color = "green";
+    }
+  });
+
+   ta.addEventListener("input", () => {
+    const remaining = 20 - ta.value.length;
+    count.textContent = `${remaining} characters left`;
+    count.style.color = remaining < 5 ? "red" : "black";
+  });
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault(); 
+    let valid = true;
+
+    if (name.value.trim().length < 3) {
+      namemsg.textContent = "Name must be at least 3 characters.";
+      namemsg.style.color = "red";
+      valid = false;
+    }
+
+    if (!(email.value.includes("@") && email.value.includes("."))) {
+      emailmsg.textContent = "Email must include '@' and '.'";
+      emailmsg.style.color = "red";
+      valid = false;
+    }
+
+     if (ta.value.trim().length === 0) {
+      count.textContent = "Message cannot be empty.";
+      count.style.color = "red";
+      valid = false;
+    }
+
+    if (valid) {
+      
+      successPopup.style.display = "block";
+
+      setTimeout(() => {
+        successPopup.style.display = "none";
+        form.reset(); 
+        namemsg.textContent = "";
+        emailmsg.textContent = "";
+        count.textContent = "";
+      }, 3000);
+    }
+  });
+
+  const themeToggle = document.getElementById('theme-toggle');
+
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'dark') {
+    document.body.classList.add('dark-theme');
+    themeToggle.checked = true;
+  } else {
+    document.body.classList.remove('dark-theme');
+    themeToggle.checked = false;
+  }
+
+  themeToggle.addEventListener('change', () => {
+    if (themeToggle.checked) {
+      document.body.classList.add('dark-theme');
+      localStorage.setItem('theme', 'dark');
+    } else {
+      document.body.classList.remove('dark-theme');
+      localStorage.setItem('theme', 'light');
+    }
+  });
+
+  </script>
+</body>
+</html>

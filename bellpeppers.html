@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="../project/favicon-32x32 1.png">
+  <title>About Bell Peppers</title>
+  <style>
+    :root {
+      --main-bg: #fff8f0;
+      --primary-color: #e74c3c;   
+      --secondary-color: #c0392b;
+      --accent-color: #FFD700;
+      --text-color: #333;
+      --card-width: 300px;
+      --card-padding: 1rem;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--main-bg);
+      color: var(--text-color);
+    }
+
+    header {
+      background-color: var(--primary-color);
+      color: white;
+      padding: calc(var(--card-padding) * 1.5);
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      animation: fadeInDown 1.5s ease;
+    }
+
+    nav {
+      background-color: green;
+      display: flex;
+      justify-content: center;
+      padding: calc(var(--card-padding) / 2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: slideIn 1.5s ease;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-color);
+      transform: scale(1.1);
+    }
+
+    #about {
+      max-width: 90%;
+      margin: 10px auto;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .grid-item {
+      background: #f9f9f9;
+      padding: var(--card-padding);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .grid-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .grid-item img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background-color: var(--primary-color);
+      color: white;
+      text-align: center;
+      padding: var(--card-padding);
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+     .grid-container1 { 
+      display: grid; 
+      grid-template-areas: "left content right"; 
+      grid-template-columns: 1fr 2fr 1fr; 
+      gap: 1rem; 
+      padding: 2rem; 
+      align-items: center; 
+    } 
+    .left { 
+        padding: 15px;
+        background: #f9f9f9;
+      grid-area: left; 
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      text-align: center; 
+    } 
+    .content { 
+        background: #f9f9f9;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        padding: 15px;
+      grid-area: content; 
+    }
+    .right { 
+        padding: 15px;
+        background: #f9f9f9;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      grid-area: right; 
+      text-align: center; 
+    } 
+    .grid-container1 img { 
+      max-width: 100%; 
+      border-radius: 8px; 
+    }
+
+    @media (max-width: 768px) { 
+      .grid-container { 
+        grid-template-areas: 
+        "left" 
+        "content" 
+        "right"; 
+        grid-template-columns: 1fr; 
+      } 
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Fresh Vegetables</h1>
+    <p>Colorful, crunchy, and full of flavor</p>
+  </header>
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="../project/index.html#about">About</a>
+    <a href="../project/index.html#shop">Check</a>
+    <a href="../project/index.html#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Bell Peppers</h2>
+    <p>
+      Bell peppers are vibrant vegetables available in red, yellow, orange, and green varieties. 
+      They are rich in vitamins, antioxidants, and add a sweet crunch to any dish. 
+      Whether eaten raw in salads, roasted, or stuffed, bell peppers bring color and nutrition to your meals.
+    </p>
+
+    <div class="grid-container">
+      <div class="grid-item">
+        <h3>Nutrition</h3>
+        <ul>
+          <li>Excellent source of Vitamin C</li>
+          <li>Contains Vitamin A and folate</li>
+          <li>Rich in antioxidants like carotenoids</li>
+          <li>Low in calories, high in fiber</li>
+        </ul>
+      </div>
+
+      <div class="grid-item">
+        <h3>Varieties</h3>
+        <ul>
+          <li>Green Bell Pepper</li>
+          <li>Red Bell Pepper</li>
+          <li>Yellow Bell Pepper</li>
+          <li>Orange Bell Pepper</li>
+        </ul>
+      </div>
+
+      <div class="grid-item">
+        <h3>Uses</h3>
+        <ul>
+          <li>Stuffed bell peppers</li>
+          <li>Grilled or roasted</li>
+          <li>Salads and stir-fries</li>
+          <li>Salsas and sauces</li>
+        </ul>
+      </div>
+
+      <div class="grid-item">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.jSuXiFyKqgAH1hjHs81jzAHaE8?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fresh Bell Peppers">
+      </div>
+    </div>
+  </section>
+
+   <section class="grid-container1">
+    <div class="left">
+      <h3>Fun Fact</h3>
+      
+      <p>Did you know? Red bell peppers have almost 11 times more beta-carotene than green ones.</p>
+    </div>
+
+    <div class="content">
+      <h2>Bell Peppers in Cuisine</h2>
+      <p>
+        Bell peppers are used worldwide in diverse cuisines. From Mediterranean stuffed peppers to Mexican fajitas, 
+        they add flavor, color, and nutrition. Their versatility makes them a staple in kitchens across the globe.
+      </p>
+      <p>
+        They pair well with onions, tomatoes, and herbs, and can be roasted, grilled, or sautéed to enhance their sweetness.
+      </p>
+    </div>
+
+    <div class="right">
+      <h3>Quick Recipe</h3>
+           <p>Try stuffing bell peppers with rice, beans, and cheese for a wholesome meal.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+</body>
+</html>

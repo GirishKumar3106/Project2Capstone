@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="../project/favicon-32x32 1.png">
+  <title>About Cucumbers</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: linear-gradient(to right, #ade7b2, #68c268);
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      animation: fadeInDown 1.5s ease;
+    }
+    nav {
+      background: #388E3C;
+      display: flex;
+      justify-content: center;
+      padding: 0.7rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: slideIn 1.5s ease;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    nav a:hover {
+      color: #FFD700;
+      transform: scale(1.1);
+    }
+    section {
+      padding: 2rem;
+      animation: fadeInUp 1.5s ease;
+      background: white;
+      margin: 2rem auto;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+    h2, h3 {
+      color: #2e7d32;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 1rem auto;
+      margin-left: 170px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    img:hover {
+      transform: scale(1.05);
+    }
+    video, audio {
+      display: block;
+      margin: 1rem auto;
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Fresh Vegetables</h1>
+    <p>Healthy, organic, and farm-fresh produce</p>
+  </header>
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="../project/index.html#about">About</a>
+    <a href="../project/index.html#shop">Check</a>
+    <a href="../project/index.html#contact">Contact</a>
+  </nav>
+
+  
+  <section>
+    <h2>About Cucumbers</h2>
+    <p>
+      Cucumbers are refreshing, hydrating vegetables that belong to the gourd family. 
+      They are low in calories, high in water content, and rich in vitamins and minerals. 
+      Cucumbers can be eaten raw in salads, pickled, or blended into drinks for a cooling effect.
+    </p>
+
+   
+    <img src="https://tse4.mm.bing.net/th/id/OIP.6OHma8LQfF0iUNXa5RoKkQHaGS?pid=ImgDet&rs=1" alt="Fresh Cucumbers">
+
+   
+    <h3>Watch a Video About Cucumbers</h3>
+    <video controls>
+      <source src="../project/istockphoto-1369266448-640_adpp_is.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  
+    <h3>Listen to a Short Audio Clip</h3>
+    <audio controls>
+      <source src="../project/1773360081266431354hv2an444k-voicemaker.in-speech.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+</body>
+</html>

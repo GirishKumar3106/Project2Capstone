@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Tomato</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../project/favicon-32x32 1.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #fceabb, #f8b500);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #e53935, #b71c1c);
+      color: white;
+      text-align: center;
+      padding: 3rem 2rem;
+      border-bottom-left-radius: 40% 10%;
+      border-bottom-right-radius: 40% 10%;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      animation: fadeInDown 1.5s ease;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background-color: #c62828;
+      display: flex;
+      justify-content: center;
+      padding: 0.8rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: slideIn 1.5s ease;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    nav a:hover {
+      color: #FFD700;
+      transform: scale(1.1);
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      animation: fadeInUp 1.5s ease;
+    }
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background-color: linear-gradient(135deg, #fff3e0, #ffe0b2);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #b71c1c;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 1rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background: linear-gradient(90deg, #e53935, #eb0d0d);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+   
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-100%); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tomatoes - Nature’s Red Jewel</h1>
+    <p>Juicy, nutritious, and bursting with flavor</p>
+  </header>
+
+  <nav>
+    <a href="../project/index.html">Home</a>
+    <a href="../project/index.html#about">About</a>
+    <a href="../project/index.html#shop">Shop</a>
+    <a href="../project/index.html#contact">Contact</a>
+  </nav>
+
+  <section>
+    <h2>About Tomatoes</h2>
+    <p>
+      Tomatoes are one of the most popular and widely consumed vegetables (technically fruits) in the world. 
+      Known for their vibrant red color and refreshing taste, they are packed with vitamins A, C, and K, 
+      as well as antioxidants like lycopene, which is linked to heart health and cancer prevention. 
+      Tomatoes are incredibly versatile — enjoyed raw in salads, blended into sauces, cooked in curries, 
+      or roasted for a rich flavor. Their balance of sweetness and acidity makes them a cornerstone of cuisines 
+      across the globe, from Italian pasta dishes to Indian curries and Mexican salsas.
+    </p>
+
+    <div class="grid-container">
+      <div class="card">
+        <h3>Nutrition</h3>
+        <ul>
+          <li>Rich in Vitamin C and A</li>
+          <li>Contains lycopene (antioxidant)</li>
+          <li>Low in calories</li>
+          <li>Supports heart health</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Uses</h3>
+        <ul>
+          <li>Salads and sandwiches</li>
+          <li>Pasta sauces</li>
+          <li>Curries and soups</li>
+          <li>Salsas and chutneys</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Fresh Tomatoes</h3>
+        <img src="https://cdn.pixabay.com/photo/2022/09/05/09/50/tomatoes-7433786_1280.jpg" alt="Fresh Tomatoes">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fresh Vegetables. All rights reserved.</p>
+  </footer>
+</body>
+</html>
